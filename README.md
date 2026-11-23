@@ -1,19 +1,19 @@
-PesaTrack
+**PesaTrack
 Student Expense & Budget Tracker
 
 PesaTrack is an offline-first Android application that helps university students track daily expenses, set monthly budgets, and build better financial habits.
 
-Problem
+**Problem
 Many university students receive limited monthly allowances but have no reliable way to monitor their spending. Most rely on memory or notebooks, which often leads to overspending before the end of the month.
 
-PesaTrack solves this by giving students a simple digital tool to:
-
+**PesaTrack solves this by giving students a simple digital tool to:
 Set a monthly budget (KES)
 Record and categorise every expense
 See remaining balance in real time
 Receive daily spending reminders
 Access practical financial literacy tips
-Features
+
+**Features
 Monthly Budgeting – Set and update a monthly spending limit
 Expense Tracking – Full Create, Read, Update, and Delete (CRUD)
 Categories – Food, Transport, Entertainment, Shopping, Airtime & Data, Other
@@ -23,7 +23,8 @@ Financial Literacy Tips – Short, practical money-management advice
 Daily Reminder – WorkManager notification that runs even when the app is closed
 Bottom Navigation – Persistent navigation between Home, History, Budget, and Tips
 Light / Dark Mode – Theme toggle with saved preference
-Tech Stack
+
+**Tech Stack
 Area	Technology
 Language	Kotlin
 UI	XML + ViewBinding + Material Design
@@ -33,7 +34,8 @@ Async	Kotlin Coroutines
 Background Work	WorkManager
 Min SDK	26
 Target SDK	35
-Architecture
+
+**Architecture
 UI Layer (MainActivity + Fragments)
         ↓
 ViewModel (Dashboard / Expense / Budget)
@@ -49,7 +51,8 @@ Repository passes the data to ExpenseDao
 Room saves the record
 LiveData notifies observers
 Home and History screens update automatically
-Project Structure
+
+**Project Structure
 com.pesatrack
 ├── data
 │   ├── local          # Room entities, DAOs, AppDatabase
@@ -63,7 +66,7 @@ com.pesatrack
 ├── util               # ReminderScheduler
 └── worker             # BudgetReminderWorker
 
-Key Technical Decisions
+**Key Technical Decisions
 Offline-first – All data is stored locally with Room so the app works without internet
 Single source of truth – Repository mediates between ViewModels and the database
 LiveData – UI updates automatically when data changes
